@@ -1,0 +1,24 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: yaz-be
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      # password: changeme      # uncomment if your redis requires auth
+      timeout: 2000ms
+
+# ---------------------------------------------------------------------------
+# Generic, extensible registry of other microservices this service may need
+# to call in the future. Add a new entry here (no code change needed) and it
+# will automatically be bound into ServicesProperties.getServices() map.
+#
+# services:
+#   yaz-notify:
+#     host: localhost
+#     port: 8082
+# ---------------------------------------------------------------------------
+services: {}

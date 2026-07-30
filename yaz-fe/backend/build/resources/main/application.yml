@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: yaz-fe
+
+# CORS: allow the React dev server to call this BFF directly
+cors:
+  allowed-origin: http://localhost:3000
+
+# ---------------------------------------------------------------------------
+# Generic, extensible registry of backend microservices this BFF talks to.
+# Add a new entry here (no code change needed) and it is automatically bound
+# into ServicesProperties.getServices() map, ready to use via RestHelper.
+# ---------------------------------------------------------------------------
+services:
+  yaz-be:
+    host: localhost
+    port: 8081
+  # yaz-notify:
+  #   host: localhost
+  #   port: 8082
